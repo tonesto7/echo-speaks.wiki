@@ -1,9 +1,7 @@
-[[Category:Unpublished SmartApps]]
-
 <span style="font-size: 40px;">[[File:EchoSpeaks.png|120px|middle]] '''Welcome to Echo Speaks'''</span>
 
 
-'''Echo Speaks''' is a utilitarian smartapp and device handler that allows you to discover, select,
+'''Echo Speaks''' is a utilitarian smart-app and device handler that allows you to discover, select,
 
 and use the Amazon Alexa Devices directly in your Smart Home Environment. '''Echo Speaks''' give 
 
